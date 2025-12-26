@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        app:cardCornerRadius="10dp"
+        app:cardElevation="4dp"
+        app:cardUseCompatPadding="true"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="12dp">
+
+            <!-- File Icon -->
+            <ImageView
+                android:id="@+id/imgFileIcon"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:src="@drawable/image"
+                android:clickable="true"
+                android:focusable="true"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <!-- File Name -->
+            <TextView
+                android:id="@+id/txtFileName"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="dc image"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="@android:color/black"
+                app:layout_constraintStart_toEndOf="@id/imgFileIcon"
+                app:layout_constraintTop_toTopOf="@id/imgFileIcon"
+                app:layout_constraintEnd_toStartOf="@id/deletebutton"
+                android:layout_marginStart="12dp" />
+
+            <!-- Delete Button -->
+            <ImageView
+                android:id="@+id/deletebutton"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/delete"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <!-- File Type -->
+            <TextView
+                android:id="@+id/txtFileType"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Image"
+                android:textSize="13sp"
+                android:textColor="#666666"
+                app:layout_constraintStart_toStartOf="@id/txtFileName"
+                app:layout_constraintTop_toBottomOf="@id/txtFileName" />
+
+            <!-- File Size -->
+            <TextView
+                android:id="@+id/txtFileSize"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="974 KB"
+                android:textSize="12sp"
+                android:textColor="#888888"
+                app:layout_constraintStart_toStartOf="@id/txtFileType"
+                app:layout_constraintTop_toBottomOf="@id/txtFileType" />
+
+            <!-- Upload Date -->
+            <TextView
+                android:id="@+id/txtUploadDate"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="17 Dec 2025"
+                android:textSize="12sp"
+                android:textColor="#888888"
+                app:layout_constraintStart_toStartOf="@id/txtFileSize"
+                app:layout_constraintTop_toBottomOf="@id/txtFileSize" />
+
+            <!-- Security Status -->
+            <TextView
+                android:id="@+id/txtSecurityStatus"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NORMAL"
+                android:textStyle="bold"
+                android:textSize="12sp"
+                android:textColor="#2E7D32"
+                app:layout_constraintStart_toStartOf="@id/txtUploadDate"
+                app:layout_constraintTop_toBottomOf="@id/txtUploadDate" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </androidx.cardview.widget.CardView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
