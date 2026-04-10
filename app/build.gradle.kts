@@ -37,16 +37,29 @@ dependencies {
     implementation(libs.material)
     implementation(libs.androidx.activity)
     implementation(libs.androidx.constraintlayout)
+<<<<<<< HEAD
+=======
 
+>>>>>>> 0a31e765241149812a206367fa88e1e8f30c6f1d
     implementation(platform("com.google.firebase:firebase-bom:33.5.1"))
     implementation("com.google.firebase:firebase-auth-ktx")
     implementation("com.google.firebase:firebase-firestore-ktx")
     implementation("com.google.firebase:firebase-database-ktx")
+<<<<<<< HEAD
+=======
 
+>>>>>>> 0a31e765241149812a206367fa88e1e8f30c6f1d
     implementation("androidx.credentials:credentials:1.5.0")
     implementation("androidx.credentials:credentials-play-services-auth:1.5.0")
     implementation("com.google.android.libraries.identity.googleid:googleid:1.1.1")
     implementation("com.squareup.okhttp3:okhttp:4.12.0")
+<<<<<<< HEAD
+    implementation("com.google.firebase:firebase-messaging:23.4.1")
+    testImplementation(libs.junit)
+    androidTestImplementation(libs.androidx.junit)
+    androidTestImplementation(libs.androidx.espresso.core)
+    implementation("com.intuit.sdp:sdp-android:1.1.1")
+=======
 
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)
@@ -55,5 +68,6 @@ dependencies {
     // for responsive for other elements like image and button etc.
     implementation("com.intuit.sdp:sdp-android:1.1.1")
     // for text
+>>>>>>> 0a31e765241149812a206367fa88e1e8f30c6f1d
     implementation("com.intuit.ssp:ssp-android:1.1.1")
 }

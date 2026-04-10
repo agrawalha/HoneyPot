@@ -68,7 +68,15 @@ class RegisterActivity : AppCompatActivity() {
                                 startActivity(Intent(this, LoginActivity::class.java))
                                 finish()
                             } else {
+<<<<<<< HEAD
+                                Toast.makeText(
+                                    this,
+                                    "Email verification failed",
+                                    Toast.LENGTH_SHORT
+                                ).show()
+=======
                                 Toast.makeText(this, "Email verification failed", Toast.LENGTH_SHORT).show()
+>>>>>>> 0a31e765241149812a206367fa88e1e8f30c6f1d
                             }
                         }
                 } else {
